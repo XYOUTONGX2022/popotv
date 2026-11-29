@@ -102,6 +102,6 @@ http://107.150.60.122/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17 农业农村
 http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17 农业农村（备用1）
-http://173.208.234.146/live/cctv17.m3u8
+http://59.39.89.130:60901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17 农业农村（备用2）
-http://74.91.26.218:82/live/cctv17hd.m3u8
+http://173.208.234.146/live/cctv17.m3u8

@@ -36,10 +36,15 @@ jobs:
           python3 probe_iptv.py --workers 24 --input "$RUNNER_TEMP/combined.m3u" --output "$RUNNER_TEMP/readable.m3u" --report "$RUNNER_TEMP/report.json"
           python3 verify_playback.py --ffmpeg "$(command -v ffmpeg)" --report "$RUNNER_TEMP/report.json" --output "$RUNNER_TEMP/candidate.m3u"
           python3 prepare_public.py "$RUNNER_TEMP/candidate.m3u" "$RUNNER_TEMP/playable.m3u" --previous playable.m3u
+      - name: Refresh CCTV lines from verified streams
+        continue-on-error: true
+        run: python3 refresh_fast.py cctv-fast.m3u "$RUNNER_TEMP/playable.m3u" "$RUNNER_TEMP/report.json" "$RUNNER_TEMP/cctv-fast.m3u"
       - uses: actions/upload-artifact@v4
         with:
           name: checked-playlist
-          path: ${{ runner.temp }}/playable.m3u
+          path: |
+            ${{ runner.temp }}/playable.m3u
+            ${{ runner.temp }}/cctv-fast.m3u
           if-no-files-found: error
           retention-days: 1
 
@@ -65,6 +70,10 @@ jobs:
           python3 prepare_public.py "$RUNNER_TEMP/playlist/playable.m3u" "$RUNNER_TEMP/final.m3u" --previous playable.m3u
           cp "$RUNNER_TEMP/final.m3u" playable.m3u
           git add playable.m3u
+          if [ -f "$RUNNER_TEMP/playlist/cctv-fast.m3u" ] && [ "$(git rev-parse "$GITHUB_SHA:cctv-fast.m3u" 2>/dev/null)" = "$(git hash-object cctv-fast.m3u)" ]; then
+            cp "$RUNNER_TEMP/playlist/cctv-fast.m3u" cctv-fast.m3u
+            git add cctv-fast.m3u
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

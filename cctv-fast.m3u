@@ -32,9 +32,7 @@ http://104.152.209.49:8181/720p/cctv5p.m3u8
 #EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
 http://110.72.84.47:808/hls/14/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+（备用1）
-http://110.72.84.44:808/hls/14/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+（备用2）
-http://61.138.99.166:10080/hls/16/index.m3u8
+http://219.147.245.238:25480/newlive/live/hls/6/live.m3u8
 #EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
 http://104.152.209.49:8181/720p/cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6（备用1）

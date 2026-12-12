@@ -1,8 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="押运风暴" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/532e38ff978eb87f25a36510c5dd7628.webp" group-title="电影" type="movie",押运风暴
+https://bfikuncdn.com/20261212/25NFl80n/index.m3u8
 #EXTINF:-1 tvg-name="冻土追击" tvg-logo="https://ynztctv.com/upload/vod/20261211-1/e20ffa5d4340f3ea9db11b47d41ee8a6.webp" group-title="电影" type="movie",冻土追击
 https://bfikuncdn.com/20261211/BlapCG8y/index.m3u8
-#EXTINF:-1 tvg-name="押运风暴" tvg-logo="https://www.mdzypic.com/upload/vod/20261211-1/c10457cc8d084632e985ca2e5f4c9313.webp" group-title="电影" type="movie",押运风暴
-https://play.modujx17.com/20261211/jnxNrF8Z/index.m3u8
 #EXTINF:-1 tvg-name="干一票大的" tvg-logo="https://ynztctv.com/upload/vod/20261209-1/f9257a50235a059f2f2b7d7adebfd63c.webp" group-title="电影" type="movie",干一票大的
 https://bfikuncdn.com/20261209/MIaIZ7ZH/index.m3u8
 #EXTINF:-1 tvg-name="苗寨秘事—1935" tvg-logo="https://www.mdzypic.com/upload/vod/20261206-1/c30ce27c7a614513889841bcb2616bcb.jpg" group-title="电影" type="movie",苗寨秘事—1935
@@ -29,41 +29,23 @@ https://play.modujx17.com/20261124/r0TSzTAV/index.m3u8
 https://bfikuncdn.com/20261122/XHhiWHjw/index.m3u8
 #EXTINF:-1 tvg-name="替补悍警" tvg-logo="https://www.mdzypic.com/upload/vod/20261122-1/e40c41e454fb51fcdf7b75163a07924b.webp" group-title="电影" type="movie",替补悍警
 https://play.modujx17.com/20261121/t4MPaYhq/index.m3u8
-#EXTINF:-1 tvg-name="自然公开课第二季 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20261204-1/c0a9260c79ea3a89b4e4d15ae4d14459.jpg" group-title="综艺" type="series",自然公开课第二季 · 第20261210期
-https://bfikuncdn.com/20261211/Trdn3MVE/index.m3u8
-#EXTINF:-1 tvg-name="声生不息·天涯共此时 · 第20261211期竖屏直拍" tvg-logo="https://ynztctv.com/upload/vod/20261118-1/7b99ac5902802783cf12ecd8340cb0f7.webp" group-title="综艺" type="series",声生不息·天涯共此时 · 第20261211期竖屏直拍
-https://bfikuncdn.com/20261211/ePTaWUrR/index.m3u8
-#EXTINF:-1 tvg-name="打歌2026·X舞台 · 第20261211期纯享" tvg-logo="https://www.mdzypic.com/upload/vod/20260912-1/6e414ad2b8dc3489e4bd665fd692ad4c.webp" group-title="综艺" type="series",打歌2026·X舞台 · 第20261211期纯享
-https://play.modujx17.com/20261211/BIue8jTB/index.m3u8
-#EXTINF:-1 tvg-name="梦想改造家第十三季 · 第20261211期纯享" tvg-logo="https://www.mdzypic.com/upload/vod/20260911-1/38daa1e56bdad977e5eabfd7b6570a3e.webp" group-title="综艺" type="series",梦想改造家第十三季 · 第20261211期纯享
-https://play.modujx17.com/20261211/BIue8jTB/index.m3u8
-#EXTINF:-1 tvg-name="瞬间喜剧挑战赛 · 第20261211期主题精编版" tvg-logo="https://www.mdzypic.com/upload/vod/20261107-1/9da68f91af3d8a60633bf40a53ad2fc6.webp" group-title="综艺" type="series",瞬间喜剧挑战赛 · 第20261211期主题精编版
-https://play.modujx17.com/20261211/NBomhEVx/index.m3u8
-#EXTINF:-1 tvg-name="京城十二时辰第六季 · 第20261211期" tvg-logo="https://www.mdzypic.com/upload/vod/20261031-1/cac200ceb13103b6ef70d9b44b50a95e.jpg" group-title="综艺" type="series",京城十二时辰第六季 · 第20261211期
-https://play.modujx17.com/20261211/vACwAZxm/index.m3u8
-#EXTINF:-1 tvg-name="继续营业中 · 第20261211期" tvg-logo="https://ynztctv.com/upload/vod/20261121-1/bdb23c649cb953c30bfe500bed9451e7.webp" group-title="综艺" type="series",继续营业中 · 第20261211期
-https://bfikuncdn.com/20261211/ughb8DBb/index.m3u8
-#EXTINF:-1 tvg-name="偏爱之恋第二季 · 第20261211期偏爱加码" tvg-logo="https://ynztctv.com/upload/vod/20261020-1/398e635c9a33307d66bc8f16a6626a00.webp" group-title="综艺" type="series",偏爱之恋第二季 · 第20261211期偏爱加码
-https://bfikuncdn.com/20261211/Gtj6vM97/index.m3u8
-#EXTINF:-1 tvg-name="后会友期 · 第20261211期加更" tvg-logo="https://ynztctv.com/upload/vod/20261022-1/383d2775f1c4811a63b4eb7da581f856.webp" group-title="综艺" type="series",后会友期 · 第20261211期加更
-https://bfikuncdn.com/20261211/yjzlyYnS/index.m3u8
-#EXTINF:-1 tvg-name="你好星期六 · 第20261211期抢先逛" tvg-logo="https://ynztctv.com/upload/vod/20221112-28/35ce8a489fd97103ca82f768c002d23f.jpg" group-title="综艺" type="series",你好星期六 · 第20261211期抢先逛
-https://bfikuncdn.com/20261211/wrJ7xc8q/index.m3u8
-#EXTINF:-1 tvg-name="国宝寻音 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20260923-1/b4107c644b99cb7a747a659c260b5f70.jpg" group-title="综艺" type="series",国宝寻音 · 第20261210期
-https://bfikuncdn.com/20261211/p2U03bob/index.m3u8
-#EXTINF:-1 tvg-name="“味”你而来第二季 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20261030-1/2b92de8b607e2877e0534e09bde20d8c.webp" group-title="综艺" type="series",“味”你而来第二季 · 第20261210期
-https://bfikuncdn.com/20261211/gHddErqw/index.m3u8
-#EXTINF:-1 tvg-name="现在就出发第四季 · 第20261211期超前彩蛋" tvg-logo="https://ynztctv.com/upload/vod/20261001-1/ac8f4b7770b9aa1df6c6f6af0820df13.webp" group-title="综艺" type="series",现在就出发第四季 · 第20261211期超前彩蛋
-https://bfikuncdn.com/20261211/Dhtx1Azq/index.m3u8
-#EXTINF:-1 tvg-name="人气美食2026 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20260513-1/6e779c23c4578f820914e7425c1ba8e4.jpg" group-title="综艺" type="series",人气美食2026 · 第20261210期
-https://bfikuncdn.com/20261211/VeVdVAVc/index.m3u8
-#EXTINF:-1 tvg-name="金牌调解2026 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20260513-1/07426365d05c6af06880036352511dad.jpg" group-title="综艺" type="series",金牌调解2026 · 第20261210期
-https://bfikuncdn.com/20261211/XVhaLINd/index.m3u8
-#EXTINF:-1 tvg-name="健康大问诊2026 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20260512-1/9fff27f8cb53e722046760d558cd2690.jpg" group-title="综艺" type="series",健康大问诊2026 · 第20261210期
-https://bfikuncdn.com/20261211/4frBuMJj/index.m3u8
-#EXTINF:-1 tvg-name="欢乐集结号2026 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20260524-1/e50794d3d822632a44dde7205937ee3e.webp" group-title="综艺" type="series",欢乐集结号2026 · 第20261210期
-https://bfikuncdn.com/20261211/zIh7RfMU/index.m3u8
-#EXTINF:-1 tvg-name="爱情保卫战2022 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20221016-25/54a02cd9f382123b36affed7fb1120d7.jpg" group-title="综艺" type="series",爱情保卫战2022 · 第20261210期
-https://bfikuncdn.com/20261211/hAEWRTzS/index.m3u8
-#EXTINF:-1 tvg-name="X诊所2026 · 第20261210期" tvg-logo="https://ynztctv.com/upload/vod/20260512-1/74ddf7e540115125efa4fd0db2242d77.webp" group-title="综艺" type="series",X诊所2026 · 第20261210期
-https://bfikuncdn.com/20261211/iZ0SIn8O/index.m3u8
+#EXTINF:-1 tvg-name="周游记第四季 · 第20261212期" tvg-logo="https://www.mdzypic.com/upload/vod/20261128-1/e11bdea3aa80654df50a7b6ca58c1400.jpg" group-title="综艺" type="series",周游记第四季 · 第20261212期
+https://play.modujx17.com/20261212/U8jEIwoN/index.m3u8
+#EXTINF:-1 tvg-name="笑有新生 · 第20261212期" tvg-logo="https://ynztctv.com/upload/vod/20251207-1/2b186fa977c6820fcb0452cc183b6fd3.jpg" group-title="综艺" type="series",笑有新生 · 第20261212期
+https://bfikuncdn.com/20261212/3m7SXhnv/index.m3u8
+#EXTINF:-1 tvg-name="你好星期六 · 第20261212期" tvg-logo="https://ynztctv.com/upload/vod/20221112-28/35ce8a489fd97103ca82f768c002d23f.jpg" group-title="综艺" type="series",你好星期六 · 第20261212期
+https://bfikuncdn.com/20261212/DVeZIHrT/index.m3u8
+#EXTINF:-1 tvg-name="喜人奇妙夜3 · 第20261212期陪看" tvg-logo="https://ynztctv.com/upload/vod/20261206-1/2d5883273396aa358471cad5da516d6b.webp" group-title="综艺" type="series",喜人奇妙夜3 · 第20261212期陪看
+https://bfikuncdn.com/20261212/XmzPme9M/index.m3u8
+#EXTINF:-1 tvg-name="音乐缘计划3 · 第20261212期第6期纯享" tvg-logo="https://ynztctv.com/upload/vod/20261030-1/4e2c959770cc31af3ea0697e4af3493b.webp" group-title="综艺" type="series",音乐缘计划3 · 第20261212期第6期纯享
+https://bfikuncdn.com/20261212/HvUZ5HgU/index.m3u8
+#EXTINF:-1 tvg-name="宇宙闪烁请注意第2季 · 第20261212期第1期(二)" tvg-logo="https://www.mdzypic.com/upload/vod/20261212-1/ca2aec3892e1176dc09dee597fa9bf8e.webp" group-title="综艺" type="series",宇宙闪烁请注意第2季 · 第20261212期第1期(二)
+https://play.modujx17.com/20261212/rvmi2nwq/index.m3u8
+#EXTINF:-1 tvg-name="笑动剧场2026 · 第20261211期" tvg-logo="https://ynztctv.com/upload/vod/20260524-1/c0d811a12898799f0685782a352090e5.jpg" group-title="综艺" type="series",笑动剧场2026 · 第20261211期
+https://bfikuncdn.com/20261212/4ukJJYsf/index.m3u8
+#EXTINF:-1 tvg-name="欢乐集结号2026 · 第20261211期" tvg-logo="https://www.mdzypic.com/upload/vod/20260518-1/e85e5a693c6382ea3181d621e9c6fd6e.jpg" group-title="综艺" type="series",欢乐集结号2026 · 第20261211期
+https://play.modujx17.com/20261212/O25y9Q3y/index.m3u8
+#EXTINF:-1 tvg-name="金牌调解2026 · 第20261211期" tvg-logo="https://ynztctv.com/upload/vod/20260513-1/07426365d05c6af06880036352511dad.jpg" group-title="综艺" type="series",金牌调解2026 · 第20261211期
+https://bfikuncdn.com/20261212/QsswIRZv/index.m3u8
+#EXTINF:-1 tvg-name="中国唱将2026 · 第20261211期" tvg-logo="https://ynztctv.com/upload/vod/20261119-1/ab9e48e17b23a5b3022bbfcd7988b76d.jpg" group-title="综艺" type="series",中国唱将2026 · 第20261211期
+https://bfikuncdn.com/20261211/GB1WQvb4/index.m3u8
